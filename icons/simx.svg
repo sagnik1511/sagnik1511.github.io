@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>SIMX</title>
+  <style>
+    .field { fill: #fff4df; }
+    .mark { fill: #1947de; }
+    @media (prefers-color-scheme: dark) {
+      .field { fill: #081525; }
+      .mark { fill: #48deff; }
+    }
+  </style>
+  <rect class="field" width="64" height="64" rx="10"/>
+  <path class="mark" fill-rule="evenodd" transform="translate(12 9) scale(.112)" d="M1 118 190 1 358 81 358 254 286 292 286 130 155 199 106 176 106 243 189 288 189 221 258 186 258 257 1 391 1 186 95 236 95 169 195 112 195 63 1 180Z M50 260v88l85-43Z M145 379 358 266 358 317 194 408Z M207 37v82l44 20 74-43Z"/>
+</svg>

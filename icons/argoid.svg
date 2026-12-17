@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 75 174 55" role="img" aria-labelledby="company">
+  <title id="company">Argoid</title>
+  <view id="mark" viewBox="14 75 58 55"/>
+  <defs>
+    <linearGradient id="edges" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#00afff"/><stop offset=".4" stop-color="#005ebd"/><stop offset="1" stop-color="#00baff"/>
+    </linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#009fff"/><stop offset="1" stop-color="#00bcff"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#edges)" stroke-linecap="round" stroke-linejoin="round" stroke-width=".72">
+    <path d="M18 94 22 88 31 85 36 80 46 79 58 82.5 64 90 68 99 64 106 54 113 50 125 46 113 36 111 30 108 20 104Z"/>
+    <path d="M18 94 30 91 22 88M20 104 24 99 18 94M24 99 30 91 31 85 45 88 36 80M24 99 30 108 30 91 37 102 36 111M30 108 37 102 45 88 30 91M46 79 45 88 58 82.5 53 94 45 88M53 94 64 90M37 102 53 94 68 99 54 106 53 94M37 102 46 109 54 106 64 106M36 111 46 109 46 113M46 109 54 113 54 106"/>
+  </g>
+  <g fill="#009eff">
+    <circle cx="18" cy="94" r="1.3"/><circle cx="22" cy="88" r="1.15"/>
+    <circle cx="31" cy="85" r="1.45"/><circle cx="36" cy="80" r="1.15"/>
+    <circle cx="46" cy="79" r="1.15"/><circle cx="64" cy="90" r="1.4"/>
+    <circle cx="68" cy="99" r="1.65"/><circle cx="64" cy="106" r="1.2"/>
+    <circle cx="54" cy="113" r="1.65"/><circle cx="50" cy="125" r="2.1"/>
+    <circle cx="46" cy="113" r="1.45"/><circle cx="36" cy="111" r="1.15"/>
+    <circle cx="30" cy="108" r="1.9"/><circle cx="20" cy="104" r="1.35"/>
+    <circle cx="24" cy="99" r="2.1"/><circle cx="46" cy="109" r="1.2"/>
+    <circle cx="54" cy="106" r="1.2"/><circle cx="53" cy="94" r="1.9"/>
+  </g>
+  <g fill="#00439b"><circle cx="30" cy="91" r="2.85"/><circle cx="37" cy="102" r="2.6"/><circle cx="45" cy="88" r="2.6"/><circle cx="58" cy="82.5" r="2.75"/></g>
+  <g fill="none" stroke="url(#letters)" stroke-linecap="round" stroke-width="1.72">
+    <path d="M111 103a7 7 0 1 1-14 0 7 7 0 1 1 14 0v7 M116.5 110V96m0 6q.9-6 7-6 M140 103a7 7 0 1 1-14 0 7 7 0 1 1 14 0v6.3c0 7.2-9.2 8.9-13 3.6 M158.5 103a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M164 96v14 M183.5 89.5V103a7 7 0 1 1-14 0 7 7 0 1 1 14 0"/>
+  </g>
+  <circle cx="164" cy="90.5" r="1.55" fill="#00acff"/>
+</svg>
