@@ -6,6 +6,7 @@ h1{word-spacing:.075em;letter-spacing:-.071em}h2{word-spacing:.035em}
 details{border-top:1px solid var(--line);margin-top:32px}summary{cursor:pointer;font-size:18px;font-weight:700;padding:24px 0}summary:hover,summary::marker{color:var(--red)}
 .outdoors{display:grid;grid-template-columns:40% 54%;gap:6%;align-items:center}.outdoors p{font-size:18px;margin:20px 0}.outdoors a{display:inline-flex;gap:10px;align-items:center;font-weight:700}
 .trek-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.5vw,24px)}
+.trek-photos .valley{grid-column:1/-1}
 .trek-photos a{display:grid;grid-template-columns:1fr auto;font-size:clamp(13px,1.15vw,17px);gap:10px 4px}
 .trek-photos img{width:100%;height:auto;display:block;border-radius:12px;grid-column:1/-1}
 @media(max-width:800px){.outdoors{display:block}.outdoors p{font-size:16px}.trek-photos{margin:26px auto 0;max-width:580px}}
