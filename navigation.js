@@ -16,7 +16,7 @@
   if(scrollY+innerHeight>=document.documentElement.scrollHeight-2){
    const anchor=document.getElementById(location.hash.slice(1));
    const selected=anchor && anchor.getBoundingClientRect().top>=top-2
-    ? items.find(({link})=>link.hash==='#'+({profiles:'about',outside:'about',education:'experience',kaggle:'achievements'}[anchor.id]||anchor.id))
+    ? items.find(({link})=>link.hash==='#'+({contact:'profiles',outside:'about',education:'experience',kaggle:'achievements'}[anchor.id]||anchor.id))
     : null;
    current=selected||items[items.length-1];
   }
