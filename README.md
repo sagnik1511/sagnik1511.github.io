@@ -21,7 +21,7 @@ Local design experiments and development files are excluded from Git. Publish on
 
 ## GitHub Pages
 
-The intended repository is [sagnik1511-portfolio](https://github.com/sagnik1511/sagnik1511-portfolio). In Settings → Pages, publish from the root of `main`. The site uses relative paths and a `.nojekyll` marker. After setup, pushing to `main` updates [the portfolio](https://sagnik1511.github.io/sagnik1511-portfolio/).
+[sagnik1511.github.io](https://github.com/sagnik1511/sagnik1511.github.io) publishes [the portfolio](https://sagnik1511.github.io/) from the root of `main` via GitHub Pages. Push to `origin main` to deploy. The site uses relative paths and a `.nojekyll` marker. The previous homepage is preserved on the `backup-before-portfolio-2026-12-17` branch. The separate [project repository](https://github.com/sagnik1511/sagnik1511-portfolio) has its own deployment.
 
 If the repository moves, update the canonical URL, sharing metadata, Person schema, sitemap and PDF portfolio link. Regenerate `social.png` at 1200 × 630 when the branding changes. Engineering notes link to the project revisions used for the measurements.
 
