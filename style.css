@@ -111,7 +111,7 @@ html[data-preview]{scroll-padding-top:86px}
 .palette i{display:block;width:17px;height:17px;border-radius:50%;background:linear-gradient(120deg,var(--swatch) 50%,var(--tone) 50%)}
 html[data-preview]:not([data-theme="Original"]) .button,html[data-preview]:not([data-theme="Original"]) .filters button[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}
 html[data-preview]:not([data-theme="Original"]) .button:hover{background:var(--ink);color:var(--bg)}
-html[data-dark] .stack img,html[data-dark] .profile-groups img,html[data-dark] .project-mark{background:#fff;border-radius:4px;padding:2px;box-sizing:content-box}
+html[data-dark] .project-mark{background:#fff;border-radius:4px;padding:2px;box-sizing:content-box}
 html[data-dark] .cover{outline:1px solid var(--border)}
 html[data-dark] .art{background:radial-gradient(var(--border) .8px,transparent 1px) center/19px 19px}
 @media(max-width:880px){.palette strong{display:none}.palette{gap:6px}.palette button{padding:7px 10px}}
@@ -125,9 +125,18 @@ html[data-dark] .art{background:radial-gradient(var(--border) .8px,transparent 1
 html[data-dark] .moon,html:not([data-dark]) .sun{display:none}
 html[data-dark] .button,html[data-dark] .filters button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
 html[data-dark] .button:hover{background:var(--ink);color:var(--bg)}
-html[data-dark] .stack img,html[data-dark] .profile-groups img{box-sizing:border-box}
-html[data-dark] .stack img{width:18px;height:18px}
-html[data-dark] .skill-grid img{width:21px;height:21px}
+/* Keep brand marks transparent and the same size in either theme. */
+html[data-dark] :is(.stack,.profile-groups,.trail-links) img{
+ filter:brightness(1.4) contrast(.76);
+}
+html[data-dark] img:is([src$="/github.svg"],[src$="/apachekafka.svg"],[src$="/modelcontextprotocol.svg"],[src$="/gnubash.svg"],[src$="/gnu.svg"]){
+ filter:brightness(0) invert(.94);
+}
+html[data-dark] img:is([src$="/prefect.svg"],[src$="/postgresql.svg"],[src$="/mysql.svg"],[src$="/cplusplus.svg"],[src$="/codeforces.svg"],[src$="/linkedin.svg"],[src$="/faiss.svg"]){
+ filter:brightness(1.85) contrast(.55);
+}
+html[data-dark] img:is([src$="/pandas.svg"],[src$="/codechef.svg"]){filter:brightness(2.4) contrast(.42)}
+html[data-dark] img:is([src*="/aws.svg"],[src*="/codex.svg"],[src$="/strava.svg"],[src$="/claude.svg"]){filter:none}
 html[data-dark] .project-mark{border-radius:7px}
 html[data-dark] .expert svg{filter:brightness(1.5)}
 html:not([data-dark])[data-theme="Original"] .songs i{color:#a4310a;background:#ffe4d8}
