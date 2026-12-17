@@ -64,17 +64,17 @@ details{border-top:1px solid var(--line);margin-top:32px}summary{cursor:pointer;
 @media(max-width:1060px){.profile-groups a{grid-template-columns:26px 1fr 19px;gap:3px 13px;padding:14px 0}.profile-groups img,.profile-groups svg{grid-row:1/3}.profile-groups svg{grid-column:3}.profile-groups span{grid-column:2}}
 @media(max-width:700px){.profile-groups{grid-template-columns:1fr;gap:32px;margin-top:26px}.profile-groups h3{font-size:20px;margin-bottom:12px}nav{font-size:clamp(11px,3.2vw,14px);gap:3px}}
 
-.education-list{list-style:none;margin:0;padding:0 0 0 7px}
-.education-list li{position:relative;padding:0 0 36px 28px}
+.education-list{list-style:none;margin:0;padding:0}
+.education-list li{position:relative;padding:0 0 36px 96px}
 .education-list li:last-child{padding-bottom:0}
-.education-list li:not(:last-child)::before{content:"";position:absolute;left:0;top:12px;height:100%;border-left:1px solid var(--border)}
-.education-list li::after{content:"";position:absolute;left:-6px;top:6px;border:2px solid var(--red);border-radius:50%;width:9px;height:9px;background:var(--bg)}
+.education-list li:not(:last-child)::before{content:"";position:absolute;left:36px;top:86px;height:calc(100% - 94px);border-left:1px solid var(--border)}
+
 .education-list h3{margin:6px 0 0;line-height:1.25}
 .education-list li p{margin:5px 0 11px}
 .education-list li div{display:flex;align-items:center;flex-wrap:wrap;gap:8px 15px;font-size:15px}
 .education-list b{padding:4px 10px;background:var(--wash);border-radius:6px;font-size:14px}
 @media(min-width:701px) and (max-width:850px){nav{left:43%;gap:11px;font-size:12px}}
-@media(max-width:560px){header{height:139px}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 0;font-size:14px}nav a:nth-child(3n+2){text-align:center}nav a:nth-child(3n){text-align:right}.education-list li{padding-left:20px}}
+@media(max-width:560px){header{height:139px}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 0;font-size:14px}nav a:nth-child(3n+2){text-align:center}nav a:nth-child(3n){text-align:right}}
 
 .career ol{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;padding:0;margin:25px 0 0}
 .career ol li{position:relative;padding-top:16px;font-size:14px;font-weight:700}
@@ -225,10 +225,13 @@ main:focus{outline:none}
 .notes a,.notes summary:hover{color:var(--accent)}
 .bio img{display:block;margin-top:26px;object-fit:cover;object-position:center top;border-radius:16px}
 .bio{align-self:start}
-.education-list li:after{display:none}
-.school{position:absolute;left:-21px;top:0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--wash);box-shadow:0 0 0 5px var(--bg);font-size:13px;font-weight:800}
-.education-list{padding-left:22px}
-.education-list li{padding-left:42px}
+.school{position:absolute;top:0;left:0;width:72px}
+.school img{display:block;width:100%;height:auto}
+@media(max-width:560px){
+ .school{width:50px}
+ .education-list li{padding-left:66px}
+ .education-list li:not(:last-child)::before{left:25px;top:62px;height:calc(100% - 70px)}
+}
 #contact .phone{vertical-align:middle}
 @media(max-width:760px){
  .bio{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
@@ -260,7 +263,7 @@ main:focus{outline:none}
  #gallery .stack,.now{display:none}
  main .split>div{max-width:100%}
 }
-.school img{object-fit:contain;border-radius:6px}
+
 @media print{
  #contact,.education-list,.career,.publication,#kaggle,#about{break-inside:avoid}
  #contact .phone,#contact h2{display:inline-block;margin:0 16pt 0 0!important}
