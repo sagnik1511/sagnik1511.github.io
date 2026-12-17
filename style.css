@@ -283,3 +283,5 @@ main:focus{outline:none}
  #experience details article,.career,.publication{padding-block:6pt!important;margin-block:3pt!important}
  #skills,#achievements,#research{break-inside:avoid}
 }
+.trail-links{display:grid;justify-items:start;gap:12px}
+.trail-links img,.trail-links svg{flex:none}
