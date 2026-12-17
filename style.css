@@ -84,6 +84,10 @@ details{border-top:1px solid var(--line);margin-top:32px}summary{cursor:pointer;
 .career ol li:last-child::after{background:var(--red);border-color:var(--red)}
 .career time{display:block;font-size:13px;font-weight:500;margin-top:2px;color:var(--muted)}
 @media(max-width:900px){.career ol li{font-size:13px}}
+/* Leave extra space after Senior Analyst in the narrow experience column. */
+@media (min-width:701px) and (max-width:900px){
+ .career ol{grid-template-columns:1fr 1fr 1.3fr .9fr}
+}
 @media(max-width:470px){.career ol{display:block;margin-top:18px}.career ol li{display:flex;justify-content:space-between;align-items:center;padding:5px 0 5px 21px;font-size:14px}.career ol li::after{top:10px}.career ol li:not(:last-child)::before{top:14px;width:1px;height:100%}.career time{margin:0}}
 
 .career-projects{margin:24px 0 0;padding-left:19px;font-size:16px;line-height:1.55;color:var(--muted)}
